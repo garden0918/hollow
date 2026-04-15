@@ -11,9 +11,6 @@ dependencies {
   compileOnly 'org.openjdk.jmh:jmh-generator-annprocess:1.21'
 }
 
-tasks.withType(JavaCompile).configureEach {
-  options.compilerArgs << '-XDignore.symbol.file'
-}
 
 jmh {
   duplicateClassesStrategy = DuplicatesStrategy.WARN
