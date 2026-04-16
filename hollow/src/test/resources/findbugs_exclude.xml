@@ -9,4 +9,10 @@
     <Field name="fieldNames" />
     <Bug pattern="MS_PKGPROTECT" />
   </Match>
+
+  <!-- Generated code intentionally stores references to mutable objects passed in;
+       suppress these as they are not real bugs for Hollow's code-generation tests. -->
+  <Match>
+    <Bug pattern="EI_EXPOSE_REP,EI_EXPOSE_REP2" />
+  </Match>
 </FindBugsFilter>
